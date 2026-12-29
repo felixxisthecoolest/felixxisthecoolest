@@ -1,12 +1,1 @@
 
-「DURRRR」
-
-Sean / Jake. 
-
-PLEASE INTTT I NEED THIS 
-
-DDLC FANDOM STRICTLY DNI
-
-HE / HIM.    IT / IT'S.
-
-
